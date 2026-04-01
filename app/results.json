@@ -1,0 +1,210 @@
+[
+  {
+    "query": "football club",
+    "terms": [
+      "football",
+      "club"
+    ],
+    "results": [
+      {
+        "rank": 1,
+        "doc_id": "100040",
+        "doc_title": "Richmond_Football_Club",
+        "score": 8.784307
+      },
+      {
+        "rank": 2,
+        "doc_id": "10030861",
+        "doc_title": "Robyn_Johannes",
+        "score": 8.067277
+      },
+      {
+        "rank": 3,
+        "doc_id": "10015073",
+        "doc_title": "Ross_Campbell_(footballer)",
+        "score": 8.043268
+      },
+      {
+        "rank": 4,
+        "doc_id": "10021776",
+        "doc_title": "Rob_Smith_(American_football,_born_1984)",
+        "score": 5.078669
+      },
+      {
+        "rank": 5,
+        "doc_id": "10020154",
+        "doc_title": "Ron_Estay",
+        "score": 5.038084
+      },
+      {
+        "rank": 6,
+        "doc_id": "10024050",
+        "doc_title": "Ron_East",
+        "score": 5.00647
+      },
+      {
+        "rank": 7,
+        "doc_id": "10020046",
+        "doc_title": "Reggie_Collier",
+        "score": 4.933591
+      },
+      {
+        "rank": 8,
+        "doc_id": "10018074",
+        "doc_title": "Richlands_High_School_(Richlands,_Virginia)",
+        "score": 4.657192
+      },
+      {
+        "rank": 9,
+        "doc_id": "10014753",
+        "doc_title": "Ralph_Matema",
+        "score": 4.451312
+      },
+      {
+        "rank": 10,
+        "doc_id": "10000169",
+        "doc_title": "Regina_High_School_(Iowa)",
+        "score": 4.147841
+      }
+    ]
+  },
+  {
+    "query": "site with book",
+    "terms": [
+      "site",
+      "with",
+      "book"
+    ],
+    "results": [
+      {
+        "rank": 1,
+        "doc_id": "10006138",
+        "doc_title": "Rotorua_Airport",
+        "score": 4.666678
+      },
+      {
+        "rank": 2,
+        "doc_id": "10022135",
+        "doc_title": "RAF_Misson",
+        "score": 4.110478
+      },
+      {
+        "rank": 3,
+        "doc_id": "1002560",
+        "doc_title": "Rocky_Mountain_Arsenal",
+        "score": 3.995665
+      },
+      {
+        "rank": 4,
+        "doc_id": "1002221",
+        "doc_title": "RAF_West_Drayton",
+        "score": 3.883142
+      },
+      {
+        "rank": 5,
+        "doc_id": "1001785",
+        "doc_title": "RAF_Wainfleet",
+        "score": 3.740746
+      },
+      {
+        "rank": 6,
+        "doc_id": "10000310",
+        "doc_title": "Rick_Elice",
+        "score": 3.71372
+      },
+      {
+        "rank": 7,
+        "doc_id": "10001001",
+        "doc_title": "RAF_Lindholme",
+        "score": 3.68578
+      },
+      {
+        "rank": 8,
+        "doc_id": "10023951",
+        "doc_title": "Restless_(novel)",
+        "score": 3.669023
+      },
+      {
+        "rank": 9,
+        "doc_id": "1001992",
+        "doc_title": "River_Burn,_Norfolk",
+        "score": 3.520588
+      },
+      {
+        "rank": 10,
+        "doc_id": "10001982",
+        "doc_title": "Robert_Gibbings",
+        "score": 3.482914
+      }
+    ]
+  },
+  {
+    "query": "research data",
+    "terms": [
+      "research",
+      "data"
+    ],
+    "results": [
+      {
+        "rank": 1,
+        "doc_id": "10022970",
+        "doc_title": "Research_data_archiving",
+        "score": 11.410894
+      },
+      {
+        "rank": 2,
+        "doc_id": "1002038",
+        "doc_title": "Robert_Taylor_(computer_scientist)",
+        "score": 6.573081
+      },
+      {
+        "rank": 3,
+        "doc_id": "10031491",
+        "doc_title": "Rowell_Huesmann",
+        "score": 5.170931
+      },
+      {
+        "rank": 4,
+        "doc_id": "1002560",
+        "doc_title": "Rocky_Mountain_Arsenal",
+        "score": 5.121469
+      },
+      {
+        "rank": 5,
+        "doc_id": "1002491",
+        "doc_title": "Rake_receiver",
+        "score": 4.548415
+      },
+      {
+        "rank": 6,
+        "doc_id": "10027791",
+        "doc_title": "Ramona_T._Mercer",
+        "score": 4.477603
+      },
+      {
+        "rank": 7,
+        "doc_id": "10029655",
+        "doc_title": "Responsive_architecture",
+        "score": 4.209291
+      },
+      {
+        "rank": 8,
+        "doc_id": "10029427",
+        "doc_title": "Rizal_Technological_University",
+        "score": 4.056576
+      },
+      {
+        "rank": 9,
+        "doc_id": "10018008",
+        "doc_title": "Richlands_High_School_(North_Carolina)",
+        "score": 3.478637
+      },
+      {
+        "rank": 10,
+        "doc_id": "10016189",
+        "doc_title": "Respiratory_disturbance_index",
+        "score": 3.424384
+      }
+    ]
+  }
+]

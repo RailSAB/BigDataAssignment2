@@ -1,0 +1,8 @@
+.venv/
+*.tar.gz
+app/.venv/
+app/.venv.tar.gz
+app/r.parquet
+app/data/
+__pycache__/
+*.pyc
